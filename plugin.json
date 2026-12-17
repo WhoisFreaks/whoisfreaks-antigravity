@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "whoisfreaks",
+  "displayName": "WhoisFreaks",
+  "version": "1.0.0",
+  "description": "Domain and IP intelligence for investigations: live, historical and reverse WHOIS, DNS history, subdomains, SSL certificates and domain reputation.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show the WHOIS history of example.com and when the registrant changed",
+    "List the subdomains of example.com and which ones are active",
+    "Check the reputation of a suspicious login domain before I open it"
+  ],
+  "author": {
+    "name": "WhoisFreaks",
+    "url": "https://whoisfreaks.com"
+  },
+  "homepage": "https://whoisfreaks.com/integrations/third-party/mcp-server",
+  "repository": "https://github.com/WhoisFreaks/whoisfreaks-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "whois",
+    "dns",
+    "domain",
+    "ip",
+    "ssl",
+    "subdomains",
+    "threat-intelligence",
+    "security",
+    "mcp"
+  ]
+}
